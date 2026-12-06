@@ -3,25 +3,25 @@
     "index-aarch64-linux": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-dg46g2YqW85UqXRJS5tcOVHfPMEhLVa0qruFKNfb45A=",
+        "narHash": "sha256-TKhSJavZ+i4kmsGHorxcaojzxWYgLw74OhXkE/r6cVA=",
         "type": "file",
-        "url": "https://github.com/JamDon2/nix-index-db/releases/download/2026-11-29/index-aarch64-linux"
+        "url": "https://github.com/JamDon2/nix-index-db/releases/download/2026-12-06/index-aarch64-linux"
       },
       "original": {
         "type": "file",
-        "url": "https://github.com/JamDon2/nix-index-db/releases/download/2026-11-29/index-aarch64-linux"
+        "url": "https://github.com/JamDon2/nix-index-db/releases/download/2026-12-06/index-aarch64-linux"
       }
     },
     "index-x86_64-linux": {
       "flake": false,
       "locked": {
-        "narHash": "sha256-RWLgPTIzVsZ4zJXBHVahHKrnjysas0tT6XR4EhsYpN8=",
+        "narHash": "sha256-mzpoIovmAhLZxn5NWnUegLnGuXceW+ImFd0LRFmJe5w=",
         "type": "file",
-        "url": "https://github.com/JamDon2/nix-index-db/releases/download/2026-11-29/index-x86_64-linux"
+        "url": "https://github.com/JamDon2/nix-index-db/releases/download/2026-12-06/index-x86_64-linux"
       },
       "original": {
         "type": "file",
-        "url": "https://github.com/JamDon2/nix-index-db/releases/download/2026-11-29/index-x86_64-linux"
+        "url": "https://github.com/JamDon2/nix-index-db/releases/download/2026-12-06/index-x86_64-linux"
       }
     },
     "root": {
