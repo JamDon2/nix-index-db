@@ -3,11 +3,11 @@
 
   inputs = {
     index-x86_64-linux = {
-      url = "https://github.com/JamDon2/nix-index-db/releases/download/2026-12-14/index-x86_64-linux";
+      url = "https://github.com/JamDon2/nix-index-db/releases/download/2026-12-20/index-x86_64-linux";
       flake = false;
     };
     index-aarch64-linux = {
-      url = "https://github.com/JamDon2/nix-index-db/releases/download/2026-12-14/index-aarch64-linux";
+      url = "https://github.com/JamDon2/nix-index-db/releases/download/2026-12-20/index-aarch64-linux";
       flake = false;
     };
   };
